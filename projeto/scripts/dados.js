@@ -1,1 +1,11 @@
-
+const destinos = [
+  {id:'cataratas',nome:'Cataratas do Iguaçu',cidade:'Foz do Iguaçu',categoria:'natureza',resumo:'Quedas-d’água de grande extensão cercadas pela Mata Atlântica.',dica:'Reserve tempo para percorrer as passarelas e respeite as orientações do parque.',imagem:'imagens/cataratas.svg'},
+  {id:'jardim-botanico',nome:'Jardim Botânico',cidade:'Curitiba',categoria:'cultura',resumo:'Jardins geométricos e estufa de vidro que se tornaram símbolos de Curitiba.',dica:'Ideal para passear com calma e observar o paisagismo.',imagem:'imagens/jardim-botanico.svg'},
+  {id:'ilha-do-mel',nome:'Ilha do Mel',cidade:'Paranaguá',categoria:'natureza',resumo:'Praias, trilhas e paisagens preservadas no litoral paranaense.',dica:'Consulte as regras de acesso e os horários de transporte marítimo.',imagem:'imagens/ilha-do-mel.svg'},
+  {id:'vila-velha',nome:'Parque Estadual de Vila Velha',cidade:'Ponta Grossa',categoria:'natureza',resumo:'Formações de arenito e paisagens naturais características dos Campos Gerais.',dica:'Verifique previamente os circuitos e a necessidade de ingresso.',imagem:'imagens/vila-velha.svg'},
+  {id:'opera-de-arame',nome:'Ópera de Arame',cidade:'Curitiba',categoria:'cultura',resumo:'Espaço cultural com estrutura metálica e cenário integrado à natureza.',dica:'Consulte a programação e as condições de visitação.',imagem:'imagens/opera-de-arame.svg'},
+  {id:'morretes',nome:'Centro Histórico de Morretes',cidade:'Morretes',categoria:'historia',resumo:'Ruas e construções históricas em uma cidade conhecida pela culinária e pela Serra do Mar.',dica:'Caminhe pelo centro e conheça as tradições gastronômicas locais.',imagem:'imagens/morretes.svg'},
+  {id:'guartela',nome:'Cânion Guartelá',cidade:'Tibagi',categoria:'natureza',resumo:'Paisagem de cânion e trilhas em área de conservação dos Campos Gerais.',dica:'Planeje o passeio de acordo com as condições e regras da unidade.',imagem:'imagens/guartela.svg'},
+  {id:'lapa',nome:'Centro Histórico da Lapa',cidade:'Lapa',categoria:'historia',resumo:'Conjunto de edificações ligado à história e à memória do Paraná.',dica:'Explore a arquitetura e busque informações sobre visitas guiadas.',imagem:'imagens/lapa.svg'},
+  {id:'parque-tangua',nome:'Parque Tanguá',cidade:'Curitiba',categoria:'natureza',resumo:'Parque urbano com jardins, mirantes e áreas para contemplação.',dica:'É uma boa opção para passeios ao ar livre na cidade.',imagem:'imagens/parque-tangua.svg'}
+];
